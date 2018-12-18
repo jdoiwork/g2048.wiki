@@ -9,3 +9,11 @@ https://docs.unity3d.com/ScriptReference/Advertisements.Advertisement.Show.html
 ```c#
 using UnityEngine.Advertisements;
 ```
+
+### 広告の表示
+```c#
+public void ShowAd()
+{
+  Advertisement.Show();
+}
+```
