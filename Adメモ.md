@@ -19,3 +19,22 @@ public void ShowAd()
   Advertisement.Show();
 }
 ```
+
+### コールバック
+
+```c#
+
+var so = new ShowOptions { resultCallback = (sr) => { /* ... */ }}
+
+Advertisement.Show(so);
+
+```
+
+### コールバック結果
+
+| ShowResult | 説明 | 
+| --- | --- | 
+| Failed | 広告の完了が失敗した |
+| Skipped | 広告がスキップされた |
+| Finished | 広告の完了が成功した |
+
