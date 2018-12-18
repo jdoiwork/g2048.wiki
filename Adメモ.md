@@ -3,7 +3,9 @@ https://docs.unity3d.com/ScriptReference/Advertisements.Advertisement.Show.html
 
 ## 概要
 
-`UnityEngine.Advertisementsを参照し、staticメソッドのAdvertisement.Showを呼ぶだけで、全画面広告が簡単に使える。`
+`UnityEngine.Advertisements`を参照し、`static`メソッドの`Advertisement.Show`を呼ぶだけで、全画面広告が簡単に使える。
+
+公式のShowメソッドのサンプルに使い方が全部載っているので見たほうがいい。
 
 ## 使い方
 
