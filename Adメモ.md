@@ -24,7 +24,7 @@ public void ShowAd()
 
 ```c#
 
-var so = new ShowOptions { resultCallback = (sr) => { /* ... */ }}
+var so = new ShowOptions { resultCallback = (sr) => { /* ... */ } };
 
 Advertisement.Show(so);
 
